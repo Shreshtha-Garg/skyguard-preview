@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>SkyGuard Gutters | Seamless Gutters &amp; Permanent LED Lighting in San Antonio, TX</title>
+    <meta
+      name="description"
+      content="Custom 5 inch and 6 inch seamless gutters fabricated on-site, gutter guards, and permanent app-controlled LED lighting in San Antonio, TX. Financing from $40/mo. Call 210-641-3242."
+    />
+    <meta name="theme-color" content="#F4F2EE" id="meta-theme-color" />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SkyGuard Gutters" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_US" />
+    <meta property="og:title" content="SkyGuard Gutters | Seamless Gutters &amp; Permanent LED Lighting in San Antonio, TX" />
+    <meta
+      property="og:description"
+      content="Custom 5 inch and 6 inch seamless gutters fabricated on-site, gutter guards, and permanent app-controlled LED lighting in San Antonio, TX. Financing from $40/mo."
+    />
+    <meta property="og:image" content="/images/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SkyGuard Gutters | Seamless Gutters &amp; Permanent LED Lighting" />
+    <meta
+      name="twitter:description"
+      content="On-site fabricated seamless gutters, gutter guards, and permanent LED lighting in San Antonio, TX. Call 210-641-3242 for a free quote."
+    />
+    <meta name="twitter:image" content="/images/twitter-image.jpg" />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('skyguard-theme');
+          var theme = saved === 'light' || saved === 'dark'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.dataset.theme = theme;
+          var meta = document.getElementById('meta-theme-color');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#0B1120' : '#F4F2EE');
+        } catch (e) {}
+        try {
+          var lang = localStorage.getItem('skyguard-lang');
+          if (lang === 'es' || lang === 'en') {
+            document.documentElement.lang = lang;
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HomeAndConstructionBusiness",
+        "name": "SkyGuard Gutters",
+        "description": "Custom 5 inch and 6 inch seamless gutters fabricated on-site, gutter guards, gutter cleaning, and permanent app-controlled LED lighting serving San Antonio, TX and surrounding areas.",
+        "telephone": "+1-210-641-3242",
+        "email": "Ccastro@sggutters.com",
+        "image": "/images/og-image.jpg",
+        "sameAs": [
+          "https://instagram.com/sggutters"
+        ],
+        "areaServed": {
+          "@type": "City",
+          "name": "San Antonio",
+          "addressRegion": "TX",
+          "addressCountry": "US"
+        },
+        "availableLanguage": ["English", "Spanish"],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "SkyGuard Exterior Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Seamless Gutters 5\" & 6\"" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gutter Guards" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gutter Cleaning" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Permanent LED Lighting" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "App Control Lighting" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "On-Site Fabrication" } }
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
